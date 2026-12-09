@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:10:26.095360+00:00",
+  "generated_at": "2026-12-09T21:52:51.387088+00:00",
   "criteria": {
     "min_subscribers": 1000,
     "max_subscribers": 30000,
@@ -10,162 +10,162 @@
   },
   "opportunities": [
     {
-      "channel": "Pulso Animal",
-      "subscribers": 1140,
-      "channel_video_count": 10,
-      "channel_age_days": 61,
-      "first_video_age_days": 18,
-      "best_ratio": 589.3,
-      "high_ratio_count": 8,
+      "channel": "Roman Notebook",
+      "subscribers": 3890,
+      "channel_video_count": 30,
+      "channel_age_days": 72,
+      "first_video_age_days": 52,
+      "best_ratio": 52.0,
+      "high_ratio_count": 10,
       "top_videos": [
         {
-          "title": "Eagle Attacks Baby Mountain Goat… Then Its Mother Strikes Back! |  Wildlife Documentary",
-          "views": 671844,
-          "ratio": 589.3,
-          "published": "2026-11-22",
-          "url": "https://www.youtube.com/watch?v=DivRiLYddRo"
+          "title": "How Rome Fed 100,000 Soldiers During War",
+          "views": 202353,
+          "ratio": 52.0,
+          "published": "2026-11-13",
+          "url": "https://www.youtube.com/watch?v=Nx_6acLBAQE"
         },
         {
-          "title": "An Eagle's Toughest Day: A Deadly Encounter With a Caracal! | Wildlife Documentary",
-          "views": 632880,
-          "ratio": 555.2,
-          "published": "2026-11-26",
-          "url": "https://www.youtube.com/watch?v=sdGlmob42bE"
+          "title": "10 Roman Army Punishments Soldiers Feared More Than Death",
+          "views": 196212,
+          "ratio": 50.4,
+          "published": "2026-11-17",
+          "url": "https://www.youtube.com/watch?v=ntEbqIWKUB8"
         },
         {
-          "title": "Golden Eagle Targets a Bear Cub… Then the Hunter Becomes the Hunted! | Wildlife Documentary",
-          "views": 163579,
-          "ratio": 143.5,
-          "published": "2026-11-30",
-          "url": "https://www.youtube.com/watch?v=-NeQp8qvRsg"
+          "title": "What Happened AFTER Roman Battles for 48 Hours Will SHOCK You",
+          "views": 143164,
+          "ratio": 36.8,
+          "published": "2026-11-27",
+          "url": "https://www.youtube.com/watch?v=04Tr9nKISyQ"
         },
         {
-          "title": "Baboon Family vs Eagles and Leopard… A Mother's Fight to Save Her Baby! | Wildlife Documentary",
-          "views": 147899,
-          "ratio": 129.7,
-          "published": "2026-11-28",
-          "url": "https://www.youtube.com/watch?v=nR62CCb6rLk"
+          "title": "What Did Roman Soldiers Do When It Rained All Week During War?",
+          "views": 86163,
+          "ratio": 22.1,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=icvKhmWHixc"
         },
         {
-          "title": "Honey Badger and Baboon Steal Eagle Eggs… Then the Eagles Return! | Wildlife Documentary",
-          "views": 83009,
-          "ratio": 72.8,
-          "published": "2026-11-20",
-          "url": "https://www.youtube.com/watch?v=eO3eAnXCOtw"
+          "title": "5 Roman Soldiers Who Terrified Entire Armies Alone",
+          "views": 80213,
+          "ratio": 20.6,
+          "published": "2026-12-01",
+          "url": "https://www.youtube.com/watch?v=DStpJ10A7Dc"
         },
         {
-          "title": "Golden Eagle vs Snow Leopard: The Battle for One Prey! | Wildlife Documentary",
-          "views": 52810,
-          "ratio": 46.3,
-          "published": "2026-12-02",
-          "url": "https://www.youtube.com/watch?v=U4t_0kpVfVU"
+          "title": "What Did Ancient Romans Actually Eat Every Day?",
+          "views": 69485,
+          "ratio": 17.9,
+          "published": "2026-11-14",
+          "url": "https://www.youtube.com/watch?v=lq5it6GcMwQ"
         },
         {
-          "title": "Grizzly Bear vs Golden Eagles: The Price of a Stolen Egg | Wildlife Documentary",
-          "views": 24227,
-          "ratio": 21.3,
-          "published": "2026-12-06",
-          "url": "https://www.youtube.com/watch?v=4V0yOR6CpnY"
-        },
-        {
-          "title": "Wolves Chase a Baby Mountain Goat… Then Its Mother Fights Back! |  Wildlife Documentary",
-          "views": 18401,
+          "title": "How Did Ancient Romans Discover Concrete?",
+          "views": 62731,
           "ratio": 16.1,
-          "published": "2026-11-24",
-          "url": "https://www.youtube.com/watch?v=ENUuG2zITMw"
+          "published": "2026-10-19",
+          "url": "https://www.youtube.com/watch?v=guemM7GNPEg"
         },
         {
-          "title": "Snow Leopard vs Ibex: One Wrong Step Changes Everything! | Wildlife Documentary",
-          "views": 6632,
-          "ratio": 5.8,
-          "published": "2026-12-04",
-          "url": "https://www.youtube.com/watch?v=K6FBlEINw9Y"
+          "title": "Why Couldn't Enemies Surprise Sleeping Ancient Roman Soldiers?",
+          "views": 59962,
+          "ratio": 15.4,
+          "published": "2026-11-22",
+          "url": "https://www.youtube.com/watch?v=ZVgwVEmeZJQ"
         },
         {
-          "title": "Red Fox vs Golden Eagle: When the Hunter Becomes the Hunted | Wildlife Documentary",
-          "views": 2627,
-          "ratio": 2.3,
-          "published": "2026-12-08",
-          "url": "https://www.youtube.com/watch?v=xA9l-YY4wBU"
+          "title": "What Did Ancient Romans Do All Day?",
+          "views": 59496,
+          "ratio": 15.3,
+          "published": "2026-11-23",
+          "url": "https://www.youtube.com/watch?v=ipFXueN265I"
+        },
+        {
+          "title": "How Ancient Romans Actually Built the Colosseum",
+          "views": 50502,
+          "ratio": 13.0,
+          "published": "2026-10-18",
+          "url": "https://www.youtube.com/watch?v=A4FKdimV_zg"
         }
       ]
     },
     {
       "channel": "Whisper",
-      "subscribers": 1090,
+      "subscribers": 1160,
       "channel_video_count": 15,
-      "channel_age_days": 18,
-      "first_video_age_days": 16,
-      "best_ratio": 104.6,
-      "high_ratio_count": 8,
+      "channel_age_days": 19,
+      "first_video_age_days": 17,
+      "best_ratio": 99.5,
+      "high_ratio_count": 7,
       "top_videos": [
         {
           "title": "Creepiest Filipino Urban Legends Explained",
-          "views": 113969,
-          "ratio": 104.6,
+          "views": 115452,
+          "ratio": 99.5,
           "published": "2026-11-28",
           "url": "https://www.youtube.com/watch?v=dSoik_3xu04"
         },
         {
           "title": "Creepiest Legends From the Philippines Explained (Part 2)",
-          "views": 86824,
-          "ratio": 79.7,
+          "views": 89651,
+          "ratio": 77.3,
           "published": "2026-11-29",
           "url": "https://www.youtube.com/watch?v=Q_YHdy-dUco"
         },
         {
           "title": "Creepiest Urban Legends From Asia Explained",
-          "views": 54832,
-          "ratio": 50.3,
+          "views": 55651,
+          "ratio": 48.0,
           "published": "2026-11-22",
           "url": "https://www.youtube.com/watch?v=BJJCw_8-5KA"
         },
         {
           "title": "Craziest Urban Legends You've Never Heard Of",
-          "views": 49139,
-          "ratio": 45.1,
+          "views": 51798,
+          "ratio": 44.7,
           "published": "2026-11-30",
           "url": "https://www.youtube.com/watch?v=qedKZ52NTqk"
         },
         {
           "title": "Scariest Legends That Turned Out To Be True",
-          "views": 21258,
-          "ratio": 19.5,
+          "views": 23554,
+          "ratio": 20.3,
           "published": "2026-12-05",
           "url": "https://www.youtube.com/watch?v=do3kqvOKQXY"
         },
         {
           "title": "Creepiest Legends From Thailand Explained",
-          "views": 20365,
-          "ratio": 18.7,
+          "views": 20707,
+          "ratio": 17.9,
           "published": "2026-11-27",
           "url": "https://www.youtube.com/watch?v=VAoN8G_bzkY"
         },
         {
           "title": "Creepiest Korean Urban Legends Explained in 12 Minutes",
-          "views": 14031,
-          "ratio": 12.9,
+          "views": 15244,
+          "ratio": 13.1,
           "published": "2026-12-02",
           "url": "https://www.youtube.com/watch?v=h3WVkFnSdFk"
         },
         {
           "title": "Creepiest Legends From Appalachia Explained in 15 minutes",
-          "views": 10984,
-          "ratio": 10.1,
+          "views": 11118,
+          "ratio": 9.6,
           "published": "2026-11-25",
           "url": "https://www.youtube.com/watch?v=Fs17UqnlMUY"
         },
         {
           "title": "Creepiest Urban Legends From Around the World Explained",
-          "views": 9379,
-          "ratio": 8.6,
+          "views": 9691,
+          "ratio": 8.4,
           "published": "2026-12-04",
           "url": "https://www.youtube.com/watch?v=kkjiSfgbeZQ"
         },
         {
           "title": "Creepiest Legends From Canada Explained",
-          "views": 8924,
-          "ratio": 8.2,
+          "views": 9059,
+          "ratio": 7.8,
           "published": "2026-11-26",
           "url": "https://www.youtube.com/watch?v=uzB4tGCL-nc"
         }
@@ -173,79 +173,79 @@
     },
     {
       "channel": "Space Time Narratives",
-      "subscribers": 17400,
+      "subscribers": 17500,
       "channel_video_count": 28,
-      "channel_age_days": 520,
-      "first_video_age_days": 448,
-      "best_ratio": 65.7,
+      "channel_age_days": 521,
+      "first_video_age_days": 449,
+      "best_ratio": 65.4,
       "high_ratio_count": 7,
       "top_videos": [
         {
           "title": "Every Terrifying Type Of Black Hole Explained",
-          "views": 1143533,
-          "ratio": 65.7,
+          "views": 1143752,
+          "ratio": 65.4,
           "published": "2025-10-08",
           "url": "https://www.youtube.com/watch?v=GqhsdY_a6no"
         },
         {
           "title": "A Light-Year Is So Big Your Brain Can’t Process It",
-          "views": 618836,
-          "ratio": 35.6,
+          "views": 620326,
+          "ratio": 35.4,
           "published": "2026-10-12",
           "url": "https://www.youtube.com/watch?v=26xDwokrQ9Q"
         },
         {
           "title": "The Most Disturbing Exoplanets We’ve Ever Found",
-          "views": 479321,
-          "ratio": 27.5,
+          "views": 479349,
+          "ratio": 27.4,
           "published": "2026-06-25",
           "url": "https://www.youtube.com/watch?v=EWFgDK8b55A"
         },
         {
           "title": "Meet the NEW Largest Star in the Universe!",
-          "views": 336647,
+          "views": 337678,
           "ratio": 19.3,
           "published": "2026-03-26",
           "url": "https://www.youtube.com/watch?v=o9vt9-rVyVM"
         },
         {
           "title": "Every Terrifying Object in the Universe Explained",
-          "views": 314214,
-          "ratio": 18.1,
+          "views": 315625,
+          "ratio": 18.0,
           "published": "2026-08-22",
           "url": "https://www.youtube.com/watch?v=C7HSVsNcN8k"
         },
         {
           "title": "The 7 Main Types Of Stars in the Universe",
-          "views": 272306,
+          "views": 272467,
           "ratio": 15.6,
           "published": "2025-10-04",
           "url": "https://www.youtube.com/watch?v=HDnySMho90w"
         },
         {
           "title": "The Most Terrifying Places in the Universe",
-          "views": 244137,
+          "views": 244183,
           "ratio": 14.0,
           "published": "2025-11-11",
           "url": "https://www.youtube.com/watch?v=vYZKE53FWwk"
         },
         {
           "title": "The Biggest Black Holes We’ve Ever Found",
-          "views": 156536,
+          "views": 156709,
           "ratio": 9.0,
           "published": "2025-12-07",
           "url": "https://www.youtube.com/watch?v=nN25gSxNpHo"
         },
         {
           "title": "The Fermi Paradox has Finally Been Solved and its NOT GOOD",
-          "views": 125010,
-          "ratio": 7.2,
+          "views": 125021,
+          "ratio": 7.1,
           "published": "2026-01-20",
           "url": "https://www.youtube.com/watch?v=6gyqclRpEHM"
         },
         {
           "title": "Something Strange Is Happening to Betelgeuse… And It's Not Good",
-          "views": 112736,
+          "views": 112894,
           "ratio": 6.5,
           "published": "2026-07-08",
           "url": "https://www.youtube.com/watch?v=V7Bo_uOci-M"
@@ -253,235 +253,242 @@
       ]
     },
     {
-      "channel": "The Astro Explainer",
-      "subscribers": 11800,
-      "channel_video_count": 10,
-      "channel_age_days": 393,
-      "first_video_age_days": 392,
-      "best_ratio": 143.1,
+      "channel": "Deep Seekerz",
+      "subscribers": 17200,
+      "channel_video_count": 27,
+      "channel_age_days": 3687,
+      "first_video_age_days": 3686,
+      "best_ratio": 73.4,
       "high_ratio_count": 6,
       "top_videos": [
         {
-          "title": "The RAREST Astronomical Events We’ll See In Our Lifetime",
-          "views": 1688950,
-          "ratio": 143.1,
-          "published": "2025-12-24",
-          "url": "https://www.youtube.com/watch?v=mVa0knwn8vI"
+          "title": "The Mystery Of Leviathan : Is This a Warning For Us? | Deep Seekerz",
+          "views": 1261892,
+          "ratio": 73.4,
+          "published": "2025-06-06",
+          "url": "https://www.youtube.com/watch?v=Bp_Y-3TPj9o"
         },
         {
-          "title": "Scariest Sounds of Space Explained",
-          "views": 1167974,
-          "ratio": 99.0,
-          "published": "2025-11-21",
-          "url": "https://www.youtube.com/watch?v=-XlQcOLLiNg"
+          "title": "7 Mythical Creatures That Might Have Actually Existed | Deep Seekerz",
+          "views": 796566,
+          "ratio": 46.3,
+          "published": "2025-05-17",
+          "url": "https://www.youtube.com/watch?v=93ryM5rJW0o"
         },
         {
-          "title": "Every Terrifying Type Of Black Hole Explained in 7 Minutes",
-          "views": 1165708,
-          "ratio": 98.8,
-          "published": "2026-09-03",
-          "url": "https://www.youtube.com/watch?v=gADQAagCjPs"
+          "title": "Most FAMOUS Mythical Creatures - Ep 02 | Deep Seekerz",
+          "views": 644383,
+          "ratio": 37.5,
+          "published": "2026-03-07",
+          "url": "https://www.youtube.com/watch?v=zsuwzHQU_v4"
         },
         {
-          "title": "Alien Worlds That Shouldn’t Exist",
-          "views": 545448,
-          "ratio": 46.2,
-          "published": "2026-02-14",
-          "url": "https://www.youtube.com/watch?v=uHHNPvAexTs"
+          "title": "Mythical Creatures That Might Existed in Real Life | Deep Seekerz",
+          "views": 626280,
+          "ratio": 36.4,
+          "published": "2025-06-13",
+          "url": "https://www.youtube.com/watch?v=w-_0WxID_Qk"
         },
         {
-          "title": "The Scariest Places In The Universe",
-          "views": 347408,
-          "ratio": 29.4,
-          "published": "2026-09-18",
-          "url": "https://www.youtube.com/watch?v=uVkmgH5VnGA"
+          "title": "Deep Sea Mysteries | Hidden Deep Sea Creatures | Deep Seekerz",
+          "views": 597599,
+          "ratio": 34.7,
+          "published": "2025-08-30",
+          "url": "https://www.youtube.com/watch?v=TaBasGUoJE8"
         },
         {
-          "title": "The Most Habitable Planets We’ve Ever Found",
-          "views": 325520,
-          "ratio": 27.6,
-          "published": "2026-10-08",
-          "url": "https://www.youtube.com/watch?v=hbmDPwfjgc8"
+          "title": "Most FAMOUS Mythical Creatures -Ep 03 | Deep Seekerz",
+          "views": 174836,
+          "ratio": 10.2,
+          "published": "2026-04-11",
+          "url": "https://www.youtube.com/watch?v=ayzRq-lSxXI"
         },
         {
-          "title": "Scariest Sounds of Space Explained (Part 2)",
-          "views": 95677,
-          "ratio": 8.1,
-          "published": "2026-08-30",
-          "url": "https://www.youtube.com/watch?v=w89BV0GmmBQ"
+          "title": "5 SCARIEST PREHISTORIC CREATURES EXTINCT NOW | Deep Seekerz",
+          "views": 111816,
+          "ratio": 6.5,
+          "published": "2025-07-12",
+          "url": "https://www.youtube.com/watch?v=2qg3GGnvKYA"
         },
         {
-          "title": "Alien Megastructures You've Never Heard Before",
-          "views": 91191,
-          "ratio": 7.7,
-          "published": "2025-11-11",
-          "url": "https://www.youtube.com/watch?v=DrQDtzQxQhY"
+          "title": "Are These Extinct Animals Still Hiding?",
+          "views": 104659,
+          "ratio": 6.1,
+          "published": "2025-03-24",
+          "url": "https://www.youtube.com/watch?v=eSsfbXTaNJ0"
         },
         {
-          "title": "The Largest Black Holes in the Universe Explained",
-          "views": 7138,
-          "ratio": 0.6,
-          "published": "2026-12-04",
-          "url": "https://www.youtube.com/watch?v=pTIksrBHv9M"
+          "title": "7 Most Deadly Animals That Still Exist in the World | Deep Seekerz",
+          "views": 91739,
+          "ratio": 5.3,
+          "published": "2025-07-24",
+          "url": "https://www.youtube.com/watch?v=TCfeWQ9weCc"
+        },
+        {
+          "title": "7 MOST FAMOUS MYTHICAL CREATURES - Ep 01 | Deep Seekerz",
+          "views": 59312,
+          "ratio": 3.4,
+          "published": "2025-09-06",
+          "url": "https://www.youtube.com/watch?v=sHBhzm_hPYQ"
         }
       ]
     },
     {
       "channel": "Philosophy Explained",
-      "subscribers": 2510,
-      "channel_video_count": 20,
-      "channel_age_days": 84,
-      "first_video_age_days": 66,
-      "best_ratio": 39.9,
+      "subscribers": 2620,
+      "channel_video_count": 19,
+      "channel_age_days": 85,
+      "first_video_age_days": 67,
+      "best_ratio": 38.4,
       "high_ratio_count": 6,
       "top_videos": [
         {
           "title": "Consumerism Is What Schopenhauer Warned Us About",
-          "views": 100259,
-          "ratio": 39.9,
+          "views": 100538,
+          "ratio": 38.4,
           "published": "2026-10-05",
           "url": "https://www.youtube.com/watch?v=N6tRHDiyxlg"
         },
         {
           "title": "Frugal Living Philosophically Explained in 26 Minutes",
-          "views": 81706,
-          "ratio": 32.6,
+          "views": 87814,
+          "ratio": 33.5,
           "published": "2026-11-26",
           "url": "https://www.youtube.com/watch?v=n981INrLsoI"
         },
         {
           "title": "Why Frugal Living is the SMARTEST Decision You Can Make - Thoreau",
-          "views": 61037,
-          "ratio": 24.3,
+          "views": 66963,
+          "ratio": 25.6,
           "published": "2026-12-02",
           "url": "https://www.youtube.com/watch?v=xO3g_Zq9eyQ"
         },
         {
-          "title": "Consumer Culture is What Jean Baudrillard Warned Us About",
-          "views": 37836,
-          "ratio": 15.1,
-          "published": "2026-11-16",
-          "url": "https://www.youtube.com/watch?v=uCwwV8AxmiE"
-        },
-        {
           "title": "Why Intelligent People Avoid Consumerism?",
-          "views": 37054,
-          "ratio": 14.8,
+          "views": 39651,
+          "ratio": 15.1,
           "published": "2026-11-01",
           "url": "https://www.youtube.com/watch?v=HwyLbz1BaIs"
         },
         {
+          "title": "Consumer Culture is What Jean Baudrillard Warned Us About",
+          "views": 38227,
+          "ratio": 14.6,
+          "published": "2026-11-16",
+          "url": "https://www.youtube.com/watch?v=uCwwV8AxmiE"
+        },
+        {
           "title": "The Disturbing Philosophy of Overconsumption Explained",
-          "views": 32607,
-          "ratio": 13.0,
+          "views": 33040,
+          "ratio": 12.6,
           "published": "2026-10-27",
           "url": "https://www.youtube.com/watch?v=d40MokgBWr0"
         },
         {
           "title": "The Disturbing Philosophy of Luxury Explained",
-          "views": 21833,
-          "ratio": 8.7,
+          "views": 21951,
+          "ratio": 8.4,
           "published": "2026-11-12",
           "url": "https://www.youtube.com/watch?v=Fj4jj_OuuYU"
         },
         {
           "title": "Why Minimalist People Scare Society | Schopenhauer",
-          "views": 17486,
-          "ratio": 7.0,
+          "views": 17658,
+          "ratio": 6.7,
           "published": "2026-11-09",
           "url": "https://www.youtube.com/watch?v=yRI8tfDZ_SY"
         },
         {
+          "title": "Why Frugal Living Appears Stupid to the Masses - Schopenhauer",
+          "views": 15115,
+          "ratio": 5.8,
+          "published": "2026-12-07",
+          "url": "https://www.youtube.com/watch?v=eMREHAG8RUw"
+        },
+        {
           "title": "Minimalism Philosophically Explained in 28 Minutes",
-          "views": 10753,
+          "views": 11318,
           "ratio": 4.3,
           "published": "2026-11-30",
           "url": "https://www.youtube.com/watch?v=xQ3mlxA5Rmg"
-        },
-        {
-          "title": "Digital Consumerism is What Bauman Warned us About",
-          "views": 10255,
-          "ratio": 4.1,
-          "published": "2026-11-21",
-          "url": "https://www.youtube.com/watch?v=bovjdVLk4tw"
         }
       ]
     },
     {
       "channel": "Rome Unscrolled",
-      "subscribers": 21300,
+      "subscribers": 21400,
       "channel_video_count": 28,
-      "channel_age_days": 106,
-      "first_video_age_days": 81,
-      "best_ratio": 131.9,
+      "channel_age_days": 107,
+      "first_video_age_days": 82,
+      "best_ratio": 131.6,
       "high_ratio_count": 5,
       "top_videos": [
         {
           "title": "What Did People in Ancient Rome Actually Do All Day?",
-          "views": 2809233,
-          "ratio": 131.9,
+          "views": 2816819,
+          "ratio": 131.6,
           "published": "2026-09-23",
           "url": "https://www.youtube.com/watch?v=U_eV4WbL6Vw"
         },
         {
           "title": "How Did Roman Soldiers Survive Freezing Nights Without Heaters?",
-          "views": 782531,
-          "ratio": 36.7,
+          "views": 782722,
+          "ratio": 36.6,
           "published": "2026-09-21",
           "url": "https://www.youtube.com/watch?v=pQWJtBUyO2s"
         },
         {
           "title": "Why Were Roman Soldiers Not Afraid to Sleep Near Enemies?",
-          "views": 358624,
+          "views": 358713,
           "ratio": 16.8,
           "published": "2026-09-19",
           "url": "https://www.youtube.com/watch?v=1xK1yqgyhLU"
         },
         {
           "title": "Why Rome’s Enemies Feared the Roman Legions More Than Anything Else",
-          "views": 355578,
-          "ratio": 16.7,
+          "views": 355725,
+          "ratio": 16.6,
           "published": "2026-09-25",
           "url": "https://www.youtube.com/watch?v=M4V0of4TVko"
         },
         {
           "title": "What Did Roman Soldiers Do at Night During War?",
-          "views": 242320,
-          "ratio": 11.4,
+          "views": 242806,
+          "ratio": 11.3,
           "published": "2026-09-18",
           "url": "https://www.youtube.com/watch?v=Op-cWw0I3JA"
         },
         {
           "title": "What Did Roman Soldiers Do When It Rained All Week During War?",
-          "views": 207730,
-          "ratio": 9.8,
+          "views": 207788,
+          "ratio": 9.7,
           "published": "2026-09-26",
           "url": "https://www.youtube.com/watch?v=8B29D75XS3o"
         },
         {
           "title": "Why Didn’t Predators Attack Roman Camps After Dark?",
-          "views": 174688,
+          "views": 174711,
           "ratio": 8.2,
           "published": "2026-09-24",
           "url": "https://www.youtube.com/watch?v=TdFKPrty7e8"
         },
         {
           "title": "How Did Rome Invent Its Most Deadly Weapons?",
-          "views": 164240,
+          "views": 164571,
           "ratio": 7.7,
           "published": "2026-09-20",
           "url": "https://www.youtube.com/watch?v=LYxqH4K20qM"
         },
         {
           "title": "What Did Roman Do For Pleasure?",
-          "views": 155520,
+          "views": 155773,
           "ratio": 7.3,
           "published": "2026-10-01",
           "url": "https://www.youtube.com/watch?v=Z8VsA_wPuV0"
         },
         {
           "title": "What Did Roman Soldiers Actually Eat During War?",
-          "views": 125674,
+          "views": 125768,
           "ratio": 5.9,
           "published": "2026-09-27",
           "url": "https://www.youtube.com/watch?v=5b-cq8RHbGI"
@@ -489,80 +496,214 @@
       ]
     },
     {
+      "channel": "Superluminal",
+      "subscribers": 4690,
+      "channel_video_count": 24,
+      "channel_age_days": 524,
+      "first_video_age_days": 502,
+      "best_ratio": 193.1,
+      "high_ratio_count": 4,
+      "top_videos": [
+        {
+          "title": "The Speed of Light (Finally) Explained in Depth",
+          "views": 905610,
+          "ratio": 193.1,
+          "published": "2026-10-23",
+          "url": "https://www.youtube.com/watch?v=pQZH0xWXa_w"
+        },
+        {
+          "title": "The Higgs Boson (Finally) Explained in Depth",
+          "views": 245689,
+          "ratio": 52.4,
+          "published": "2026-10-15",
+          "url": "https://www.youtube.com/watch?v=OQhoOmXtpZ4"
+        },
+        {
+          "title": "4D (Finally) Explained in Depth",
+          "views": 221212,
+          "ratio": 47.2,
+          "published": "2026-10-30",
+          "url": "https://www.youtube.com/watch?v=cVdJbkNjrwE"
+        },
+        {
+          "title": "The Most Powerful Particle Ever Seen",
+          "views": 104798,
+          "ratio": 22.3,
+          "published": "2026-10-09",
+          "url": "https://www.youtube.com/watch?v=fXGolRnqxQo"
+        },
+        {
+          "title": "The IMPOSSIBLE Physics Near Absolute Zero",
+          "views": 21835,
+          "ratio": 4.7,
+          "published": "2026-11-02",
+          "url": "https://www.youtube.com/watch?v=eaGP7i-BGi0"
+        },
+        {
+          "title": "This Black Hole Is Bigger Than Physics Allows",
+          "views": 18722,
+          "ratio": 4.0,
+          "published": "2026-10-27",
+          "url": "https://www.youtube.com/watch?v=lHKLKukhfVo"
+        },
+        {
+          "title": "This Is What an Atom REALLY Looks Like",
+          "views": 8823,
+          "ratio": 1.9,
+          "published": "2026-11-11",
+          "url": "https://www.youtube.com/watch?v=kUjKCsxJXYg"
+        },
+        {
+          "title": "Gravity (Finally) Explained in Depth",
+          "views": 8374,
+          "ratio": 1.8,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/watch?v=vCvy1WX0cRU"
+        },
+        {
+          "title": "The Most Mysterious Particle EVER Seen",
+          "views": 6801,
+          "ratio": 1.5,
+          "published": "2026-10-20",
+          "url": "https://www.youtube.com/watch?v=N9zDN7K-ud4"
+        },
+        {
+          "title": "Could a Particle Collider Really Destroy the Earth?",
+          "views": 6031,
+          "ratio": 1.3,
+          "published": "2026-10-02",
+          "url": "https://www.youtube.com/watch?v=xDosJjQebYM"
+        }
+      ]
+    },
+    {
+      "channel": "Phobix",
+      "subscribers": 13200,
+      "channel_video_count": 6,
+      "channel_age_days": 2803,
+      "first_video_age_days": 167,
+      "best_ratio": 173.7,
+      "high_ratio_count": 3,
+      "top_videos": [
+        {
+          "title": "6 Most Disturbing Urban Exploration Moments Caught On Camera (Vol. 1)",
+          "views": 2292302,
+          "ratio": 173.7,
+          "published": "2026-06-25",
+          "url": "https://www.youtube.com/watch?v=aBNPlIaeriA"
+        },
+        {
+          "title": "6 Most Disturbing Urban Exploration Moments Caught On Camera (Vol. 2)",
+          "views": 678889,
+          "ratio": 51.4,
+          "published": "2026-09-03",
+          "url": "https://www.youtube.com/watch?v=6V6z2ZeHvw4"
+        },
+        {
+          "title": "5 Most Disturbing Paranormal Police Encounters",
+          "views": 293793,
+          "ratio": 22.3,
+          "published": "2026-09-10",
+          "url": "https://www.youtube.com/watch?v=W5GvIePaiCc"
+        },
+        {
+          "title": "6 Most Disturbing Stalker Encounters Caught on Camera",
+          "views": 39031,
+          "ratio": 3.0,
+          "published": "2026-08-27",
+          "url": "https://www.youtube.com/watch?v=I_3pnziSG0A"
+        },
+        {
+          "title": "6 Disturbing Tunnel Encounters Caught on Camera",
+          "views": 23243,
+          "ratio": 1.8,
+          "published": "2026-09-17",
+          "url": "https://www.youtube.com/watch?v=fL80czPH8co"
+        },
+        {
+          "title": "6 Most Disturbing Travel Encounters Caught on Camera",
+          "views": 16803,
+          "ratio": 1.3,
+          "published": "2026-07-23",
+          "url": "https://www.youtube.com/watch?v=ByF0DfJ112Y"
+        }
+      ]
+    },
+    {
       "channel": "Zoxi ",
       "subscribers": 4160,
       "channel_video_count": 17,
-      "channel_age_days": 176,
-      "first_video_age_days": 153,
+      "channel_age_days": 177,
+      "first_video_age_days": 154,
       "best_ratio": 85.7,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "Every Mythology in the World Explained in 13 Minutes",
-          "views": 356608,
+          "views": 356698,
           "ratio": 85.7,
           "published": "2026-08-10",
           "url": "https://www.youtube.com/watch?v=dtOhXagWmN4"
         },
         {
           "title": "Every Werewolf Type Explained in 6 Minutes ",
-          "views": 257816,
-          "ratio": 62.0,
+          "views": 259914,
+          "ratio": 62.5,
           "published": "2026-07-25",
           "url": "https://www.youtube.com/watch?v=MCQJ15a_tJE"
         },
         {
           "title": "Every Types of Dragons Explained in 6 Minutes",
-          "views": 175814,
+          "views": 176099,
           "ratio": 42.3,
           "published": "2026-07-30",
           "url": "https://www.youtube.com/watch?v=vJ3upwfgKl8"
         },
         {
           "title": "Every underated Mythology in the World Explained in 21 minutes",
-          "views": 23402,
+          "views": 23408,
           "ratio": 5.6,
           "published": "2026-08-25",
           "url": "https://www.youtube.com/watch?v=1aNX_KS1aNo"
         },
         {
           "title": "Every Type of Wereanimal Explained in 15 Minutes",
-          "views": 20214,
+          "views": 20232,
           "ratio": 4.9,
           "published": "2026-08-29",
           "url": "https://www.youtube.com/watch?v=p2lwadl1TJA"
         },
         {
           "title": "Every Mythological Creature's Realistic Physique Explained in 13 Minutes",
-          "views": 12592,
+          "views": 12597,
           "ratio": 3.0,
           "published": "2026-08-18",
           "url": "https://www.youtube.com/watch?v=6BQkxzSvguI"
         },
         {
           "title": "Every Werewolf Type Explained in 18 Minutes (Part 2)",
-          "views": 11066,
+          "views": 11354,
           "ratio": 2.7,
           "published": "2026-09-10",
           "url": "https://www.youtube.com/watch?v=Gl98nHuun8E"
         },
         {
           "title": "Every Demon and Devil from Mythology Explained in 8 Minutes",
-          "views": 9279,
+          "views": 9299,
           "ratio": 2.2,
           "published": "2026-08-04",
           "url": "https://www.youtube.com/watch?v=9pRb1P8D-SU"
         },
         {
           "title": "Every FORGOTTEN Dragon Type Explained in 15 Minutes",
-          "views": 7462,
+          "views": 7494,
           "ratio": 1.8,
           "published": "2026-09-16",
           "url": "https://www.youtube.com/watch?v=vgGqNlJ_-pE"
         },
         {
           "title": "Every monster from Japanese Mythology Explained in 18 minutes",
-          "views": 7209,
+          "views": 7219,
           "ratio": 1.7,
           "published": "2026-09-02",
           "url": "https://www.youtube.com/watch?v=RV6ID2djFT4"
@@ -571,79 +712,79 @@
     },
     {
       "channel": "WW2 Escape Stories",
-      "subscribers": 8400,
+      "subscribers": 8460,
       "channel_video_count": 16,
-      "channel_age_days": 46,
-      "first_video_age_days": 45,
-      "best_ratio": 60.5,
+      "channel_age_days": 47,
+      "first_video_age_days": 46,
+      "best_ratio": 60.8,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "The True Story of Chuck Yeager, the Downed Pilot Who Carried a Wounded Comrade Across the Pyrenees",
-          "views": 508499,
-          "ratio": 60.5,
+          "views": 514713,
+          "ratio": 60.8,
           "published": "2026-11-01",
           "url": "https://www.youtube.com/watch?v=cyCfGL5TGow"
         },
         {
           "title": "The American POW Who Stole a German Fighter and Flew to Freedom: The Bob Hoover Story",
-          "views": 381524,
+          "views": 384337,
           "ratio": 45.4,
           "published": "2026-10-30",
           "url": "https://www.youtube.com/watch?v=w6dR95IL5oY"
         },
         {
           "title": "How an American Ace Escaped the Germans Disguised as a Woman: Ken Dahlberg | WW2 Documentary",
-          "views": 94332,
-          "ratio": 11.2,
+          "views": 95847,
+          "ratio": 11.3,
           "published": "2026-11-21",
           "url": "https://www.youtube.com/watch?v=0MoAjl_m2co"
         },
         {
           "title": "The RAF Officer Who Escaped 13 Times, Even From Sachsenhausen — The True Story of Jimmy James",
-          "views": 73002,
-          "ratio": 8.7,
+          "views": 73092,
+          "ratio": 8.6,
           "published": "2026-11-03",
           "url": "https://www.youtube.com/watch?v=ACcjtunfr7A"
         },
         {
           "title": "The American WW2 Pilot Who Took Off With His Captors Still on the Wing: The Jack Ilfrey Story",
-          "views": 56292,
+          "views": 56577,
           "ratio": 6.7,
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=4PTj7oC8D9E"
         },
         {
           "title": "The Tragic Story of George Grimson: The RAF Sergeant Who Escaped in German Uniform and Vanished",
-          "views": 56257,
+          "views": 56446,
           "ratio": 6.7,
           "published": "2026-10-26",
           "url": "https://www.youtube.com/watch?v=GJgRVdiW3-A"
         },
         {
           "title": "Why the Germans Never Caught America’s Top Ace: The Bud Mahurin Story",
-          "views": 41934,
+          "views": 42190,
           "ratio": 5.0,
           "published": "2026-11-07",
           "url": "https://www.youtube.com/watch?v=j7nxFE2m0os"
         },
         {
           "title": "The Hidden Story of Douglas Bader, the Legless Ace Who Escaped Down a Rope of Bedsheets",
-          "views": 22006,
+          "views": 22058,
           "ratio": 2.6,
           "published": "2026-11-05",
           "url": "https://www.youtube.com/watch?v=XMioEtbyu0Q"
         },
         {
           "title": "How Soviet Officer Alexander Pechersky Broke 300 Prisoners Out of Sobibor",
-          "views": 19650,
-          "ratio": 2.3,
+          "views": 19886,
+          "ratio": 2.4,
           "published": "2026-10-28",
           "url": "https://www.youtube.com/watch?v=q6dNYSmbO9g"
         },
         {
           "title": "The Hidden Story of Johnny Checketts — the Ace Shot Down in Flames and Hunted Across France",
-          "views": 18054,
+          "views": 18136,
           "ratio": 2.1,
           "published": "2026-11-13",
           "url": "https://www.youtube.com/watch?v=8ma14b0E3KI"
@@ -652,82 +793,163 @@
     },
     {
       "channel": "Unsolved Odyssey",
-      "subscribers": 2430,
+      "subscribers": 2440,
       "channel_video_count": 23,
-      "channel_age_days": 594,
-      "first_video_age_days": 591,
-      "best_ratio": 33.1,
+      "channel_age_days": 595,
+      "first_video_age_days": 592,
+      "best_ratio": 33.0,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "Inside The Most Dangerous Ocean Mysteries Part 1",
-          "views": 80428,
-          "ratio": 33.1,
+          "views": 80456,
+          "ratio": 33.0,
           "published": "2025-05-06",
           "url": "https://www.youtube.com/watch?v=0lpRKIcTMMI"
         },
         {
           "title": "18 Terrifying Ocean Mysteries That Swallowed Entire Ships",
-          "views": 73381,
-          "ratio": 30.2,
+          "views": 73556,
+          "ratio": 30.1,
           "published": "2025-06-03",
           "url": "https://www.youtube.com/watch?v=mQ9ISSZ0sbE"
         },
         {
           "title": "4 HOURS Of MOST Unsolved Ocean Mysteries That Cannot Be Explained",
-          "views": 34712,
+          "views": 34816,
           "ratio": 14.3,
           "published": "2025-06-05",
           "url": "https://www.youtube.com/watch?v=yvf1JMgyCag"
         },
         {
           "title": "4+ Hours of REAL Sea Disasters To Fall Asleep To",
-          "views": 17816,
+          "views": 17858,
           "ratio": 7.3,
           "published": "2025-06-30",
           "url": "https://www.youtube.com/watch?v=zlCyjzW4yYU"
         },
         {
           "title": "Mysterious Deep Sea Scary Stories to Fall Asleep To",
-          "views": 13787,
+          "views": 13821,
           "ratio": 5.7,
           "published": "2025-07-05",
           "url": "https://www.youtube.com/watch?v=ghoX37HWa_Y"
         },
         {
           "title": "19 Most Dangerous Ocean Mysteries Unveiled from the Deep",
-          "views": 8716,
+          "views": 8740,
           "ratio": 3.6,
           "published": "2025-05-27",
           "url": "https://www.youtube.com/watch?v=-9sN7Oje4-A"
         },
         {
           "title": "Inside The Most Dangerous Ocean Mysteries Part 2",
-          "views": 7007,
+          "views": 7032,
           "ratio": 2.9,
           "published": "2025-05-10",
           "url": "https://www.youtube.com/watch?v=0Z0nz9fwXUo"
         },
         {
           "title": "4 Hours+ of Deep Sea Creatures Documentary Sleep Story with Ocean Sounds",
-          "views": 5989,
+          "views": 5999,
           "ratio": 2.5,
           "published": "2025-06-19",
           "url": "https://www.youtube.com/watch?v=T_msc083XFo"
         },
         {
           "title": "Mysterious Deep Sea Stories to Fall Asleep To",
-          "views": 5090,
+          "views": 5099,
           "ratio": 2.1,
           "published": "2025-06-21",
           "url": "https://www.youtube.com/watch?v=_qX38c9yKwk"
         },
         {
           "title": "18 Terrifying Ocean Mysteries That Scream from the Deep",
-          "views": 3526,
-          "ratio": 1.5,
+          "views": 3529,
+          "ratio": 1.4,
           "published": "2025-06-01",
           "url": "https://www.youtube.com/watch?v=5ELJBqtAnn0"
+        }
+      ]
+    },
+    {
+      "channel": "Cosmic Void",
+      "subscribers": 9630,
+      "channel_video_count": 10,
+      "channel_age_days": 282,
+      "first_video_age_days": 185,
+      "best_ratio": 201.7,
+      "high_ratio_count": 2,
+      "top_videos": [
+        {
+          "title": "Why TON 618 is The Scariest Black Hole in the Universe",
+          "views": 1942607,
+          "ratio": 201.7,
+          "published": "2026-07-12",
+          "url": "https://www.youtube.com/watch?v=Em3HCTeTlQg"
+        },
+        {
+          "title": "Why Stephenson 2-18 is the Scariest Star",
+          "views": 178652,
+          "ratio": 18.6,
+          "published": "2026-09-13",
+          "url": "https://www.youtube.com/watch?v=Iw_bUCLhn_0"
+        },
+        {
+          "title": "Phoenix A*: The Biggest Object Ever Found",
+          "views": 28663,
+          "ratio": 3.0,
+          "published": "2026-07-22",
+          "url": "https://www.youtube.com/watch?v=IIGv8SRol_k"
+        },
+        {
+          "title": "How a Star Became the Most Magnetic Object in the Universe",
+          "views": 8753,
+          "ratio": 0.9,
+          "published": "2026-08-19",
+          "url": "https://www.youtube.com/watch?v=0JkRRgLSsrA"
+        },
+        {
+          "title": "The Great Attractor: The Most Mysterious Force in the Universe",
+          "views": 7340,
+          "ratio": 0.8,
+          "published": "2026-09-19",
+          "url": "https://www.youtube.com/watch?v=I3E9pOUzuAM"
+        },
+        {
+          "title": "The Cosmic Theory Scientists Fear Most – The Fermi Paradox",
+          "views": 5659,
+          "ratio": 0.6,
+          "published": "2026-07-27",
+          "url": "https://www.youtube.com/watch?v=-IIwNQIZ884"
+        },
+        {
+          "title": "Why Io Is the Scariest Moon in the Solar System",
+          "views": 5255,
+          "ratio": 0.5,
+          "published": "2026-06-07",
+          "url": "https://www.youtube.com/watch?v=c5-XAxAWGd0"
+        },
+        {
+          "title": "Why Voyager Is the Most Important Machine Humanity Ever Built",
+          "views": 2081,
+          "ratio": 0.2,
+          "published": "2026-07-17",
+          "url": "https://www.youtube.com/watch?v=CpSKsnf2dJg"
+        },
+        {
+          "title": "James Webb Just Found Black Holes That Shouldn't Exist",
+          "views": 2353,
+          "ratio": 0.2,
+          "published": "2026-07-06",
+          "url": "https://www.youtube.com/watch?v=ytN6_DtuXww"
+        },
+        {
+          "title": "James Webb Detected Something That Breaks Einstein's Entire Model",
+          "views": 2096,
+          "ratio": 0.2,
+          "published": "2026-06-27",
+          "url": "https://www.youtube.com/watch?v=B-DjFuDNa3c"
         }
       ]
     },
@@ -735,35 +957,35 @@
       "channel": "False Profit",
       "subscribers": 7860,
       "channel_video_count": 20,
-      "channel_age_days": 515,
-      "first_video_age_days": 427,
+      "channel_age_days": 517,
+      "first_video_age_days": 429,
       "best_ratio": 99.1,
       "high_ratio_count": 2,
       "top_videos": [
         {
           "title": "What Happens When Economists Run a Country",
-          "views": 779238,
+          "views": 779274,
           "ratio": 99.1,
           "published": "2026-08-18",
           "url": "https://www.youtube.com/watch?v=DoG6_3PFHN0"
         },
         {
           "title": "Why Rome Never Industrialized",
-          "views": 265152,
+          "views": 265168,
           "ratio": 33.7,
           "published": "2026-04-08",
           "url": "https://www.youtube.com/watch?v=uR8-AF6NJcc"
         },
         {
           "title": "Is Europe Falling Behind?",
-          "views": 66448,
+          "views": 66449,
           "ratio": 8.5,
           "published": "2026-01-03",
           "url": "https://www.youtube.com/watch?v=LCpagSqu6L0"
         },
         {
           "title": "Economics Explained Is A Junk Channel",
-          "views": 30756,
+          "views": 30759,
           "ratio": 3.9,
           "published": "2026-09-12",
           "url": "https://www.youtube.com/watch?v=rNiHjxe9g_A"
@@ -777,7 +999,7 @@
         },
         {
           "title": "Richard Murphy Doesn't Understand Economics",
-          "views": 3315,
+          "views": 3329,
           "ratio": 0.4,
           "published": "2025-11-24",
           "url": "https://www.youtube.com/watch?v=IJ9Teua4cWc"
@@ -813,24 +1035,49 @@
       ]
     },
     {
+      "channel": "Mythology explainer",
+      "subscribers": 1040,
+      "channel_video_count": 2,
+      "channel_age_days": 29,
+      "first_video_age_days": 29,
+      "best_ratio": 180.6,
+      "high_ratio_count": 1,
+      "top_videos": [
+        {
+          "title": "Entire history of Indian gods (must watch)",
+          "views": 187809,
+          "ratio": 180.6,
+          "published": "2026-11-10",
+          "url": "https://www.youtube.com/watch?v=qUfnho40TlE"
+        },
+        {
+          "title": "What Happens After You Die? |The Garuda Purana Explains",
+          "views": 5927,
+          "ratio": 5.7,
+          "published": "2026-12-08",
+          "url": "https://www.youtube.com/watch?v=rTE_uGa4BWQ"
+        }
+      ]
+    },
+    {
       "channel": "The Ocean Chronicler",
       "subscribers": 7270,
       "channel_video_count": 16,
-      "channel_age_days": 243,
-      "first_video_age_days": 234,
+      "channel_age_days": 244,
+      "first_video_age_days": 235,
       "best_ratio": 131.1,
       "high_ratio_count": 1,
       "top_videos": [
         {
           "title": "Why We Stopped Exploring the Bottom of the Ocean and What Is Down There?",
-          "views": 952971,
+          "views": 953135,
           "ratio": 131.1,
           "published": "2026-04-18",
           "url": "https://www.youtube.com/watch?v=dBl2w_R7e-s"
         },
         {
           "title": "Deep Sea Mysteries That Scientists Can't Explain",
-          "views": 56350,
+          "views": 56368,
           "ratio": 7.8,
           "published": "2026-05-28",
           "url": "https://www.youtube.com/watch?v=aVerp5u4HoU"
@@ -844,7 +1091,7 @@
         },
         {
           "title": "The Waterfall Under the Ocean Taller Than Any on Land",
-          "views": 10305,
+          "views": 10313,
           "ratio": 1.4,
           "published": "2026-07-07",
           "url": "https://www.youtube.com/watch?v=ZyDv7gMued4"
@@ -895,51 +1142,51 @@
     },
     {
       "channel": "The Financial Archives",
-      "subscribers": 5350,
+      "subscribers": 5370,
       "channel_video_count": 21,
-      "channel_age_days": 680,
-      "first_video_age_days": 495,
-      "best_ratio": 72.7,
+      "channel_age_days": 681,
+      "first_video_age_days": 496,
+      "best_ratio": 73.0,
       "high_ratio_count": 1,
       "top_videos": [
         {
           "title": "Every Type of Investment Explained for Beginners",
-          "views": 388954,
-          "ratio": 72.7,
+          "views": 391764,
+          "ratio": 73.0,
           "published": "2025-07-30",
           "url": "https://www.youtube.com/watch?v=i-To1GILOhA"
         },
         {
           "title": "POV: You Are The World's First Trillionaire",
-          "views": 9070,
+          "views": 9096,
           "ratio": 1.7,
           "published": "2026-06-24",
           "url": "https://www.youtube.com/watch?v=eR4kJWqTLgM"
         },
         {
           "title": "Every Type of Investment Explained like You're 5",
-          "views": 8297,
-          "ratio": 1.6,
+          "views": 8317,
+          "ratio": 1.5,
           "published": "2025-08-27",
           "url": "https://www.youtube.com/watch?v=pdOHCtlxaKo"
         },
         {
           "title": "The WORST Business Decisions Explained like You're 10",
-          "views": 2964,
+          "views": 2966,
           "ratio": 0.6,
           "published": "2026-03-21",
           "url": "https://www.youtube.com/watch?v=dsvXPNi0-K0"
         },
         {
           "title": "Every Major Market Crash Explained in 15 minutes",
-          "views": 2429,
+          "views": 2438,
           "ratio": 0.5,
           "published": "2025-10-08",
           "url": "https://www.youtube.com/watch?v=wJnTKdtddOk"
         },
         {
           "title": "The Wolf Of Wall Street Scam Explained in 18 minutes",
-          "views": 1435,
+          "views": 1436,
           "ratio": 0.3,
           "published": "2026-07-08",
           "url": "https://www.youtube.com/watch?v=lGye68VJbwM"
@@ -953,21 +1200,21 @@
         },
         {
           "title": "Every Complex Financial Terms Explained in 8 minutes",
-          "views": 1527,
+          "views": 1533,
           "ratio": 0.3,
           "published": "2025-12-10",
           "url": "https://www.youtube.com/watch?v=gKNt9NTy8WY"
         },
         {
           "title": "Every Stock Market Term Explained for BEGINNERS.",
-          "views": 1380,
+          "views": 1381,
           "ratio": 0.3,
           "published": "2025-09-13",
           "url": "https://www.youtube.com/watch?v=IXJCZifKEQU"
         },
         {
           "title": "The Untold Story of The Great Depression",
-          "views": 1324,
+          "views": 1330,
           "ratio": 0.2,
           "published": "2026-10-28",
           "url": "https://www.youtube.com/watch?v=5KGuMJDSw-0"
