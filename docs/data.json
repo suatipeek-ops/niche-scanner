@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:30:51.156742+00:00",
+  "generated_at": "2026-12-30T14:46:53.803266+00:00",
   "criteria": {
     "min_subscribers": 1000,
     "max_subscribers": 30000,
@@ -10,83 +10,83 @@
   },
   "opportunities": [
     {
-      "channel": "Urban Lore Decoded",
-      "subscribers": 1050,
-      "channel_video_count": 27,
-      "channel_age_days": 24,
-      "first_video_age_days": 22,
-      "best_ratio": 162.2,
+      "channel": "Whisper",
+      "subscribers": 2730,
+      "channel_video_count": 16,
+      "channel_age_days": 39,
+      "first_video_age_days": 37,
+      "best_ratio": 55.1,
       "high_ratio_count": 7,
       "top_videos": [
         {
-          "title": "What If Teke Teke Was Your Mom and Kunekune Was Your Dad? | Japanese Legend",
-          "views": 170293,
-          "ratio": 162.2,
-          "published": "2026-12-24",
-          "url": "https://www.youtube.com/watch?v=_X_6yL8EI-k"
+          "title": "Creepiest Filipino Urban Legends Explained",
+          "views": 150357,
+          "ratio": 55.1,
+          "published": "2026-11-28",
+          "url": "https://www.youtube.com/watch?v=dSoik_3xu04"
         },
         {
-          "title": "What If Hanako-san and Teke Teke Were Your Sisters? | Japanese Legend",
-          "views": 158164,
-          "ratio": 150.6,
-          "published": "2026-12-26",
-          "url": "https://www.youtube.com/watch?v=MFrAI2Raq1w"
+          "title": "Creepiest Legends From the Philippines Explained (Part 2)",
+          "views": 139861,
+          "ratio": 51.2,
+          "published": "2026-11-29",
+          "url": "https://www.youtube.com/watch?v=Q_YHdy-dUco"
         },
         {
-          "title": "What If Hanako-san and Aka Manto Were Your Siblings? | Japanese Legend",
-          "views": 93238,
-          "ratio": 88.8,
-          "published": "2026-12-23",
-          "url": "https://www.youtube.com/watch?v=mtOdKHQQ4Is"
+          "title": "Scariest Legends That Turned Out To Be True",
+          "views": 92163,
+          "ratio": 33.8,
+          "published": "2026-12-05",
+          "url": "https://www.youtube.com/watch?v=do3kqvOKQXY"
         },
         {
-          "title": "What If Hanako-san Was Your Big Sister? | Japanese Legend",
-          "views": 62148,
-          "ratio": 59.2,
-          "published": "2026-12-15",
-          "url": "https://www.youtube.com/watch?v=iISkGsoy9Gk"
+          "title": "Craziest Urban Legends You've Never Heard Of",
+          "views": 75450,
+          "ratio": 27.6,
+          "published": "2026-11-30",
+          "url": "https://www.youtube.com/watch?v=qedKZ52NTqk"
         },
         {
-          "title": "What If Every Japanese Ghost Was Terrified of YOU? | Japanese Legend",
-          "views": 45495,
-          "ratio": 43.3,
-          "published": "2026-12-28",
-          "url": "https://www.youtube.com/watch?v=nfh36XO32XI"
+          "title": "Two Trees With No Branches? Don't Look Up",
+          "views": 73010,
+          "ratio": 26.7,
+          "published": "2026-11-22",
+          "url": "https://www.youtube.com/watch?v=BJJCw_8-5KA"
         },
         {
-          "title": "What If Hachishakusama Was Your Big Sister? | Japanese Legend",
-          "views": 15919,
-          "ratio": 15.2,
-          "published": "2026-12-22",
-          "url": "https://www.youtube.com/watch?v=Pb4j4fGzDjM"
+          "title": "Creepiest Korean Urban Legends Explained in 12 Minutes",
+          "views": 30206,
+          "ratio": 11.1,
+          "published": "2026-12-02",
+          "url": "https://www.youtube.com/watch?v=h3WVkFnSdFk"
         },
         {
-          "title": "What If Kuchisake-onna Was Your Mom and Noppera-bo Was Your Dad? | Japanese Legend",
-          "views": 14817,
-          "ratio": 14.1,
-          "published": "2026-12-27",
-          "url": "https://www.youtube.com/watch?v=fhNNS8P-u0Q"
+          "title": "Creepiest Legends From Thailand Explained",
+          "views": 27987,
+          "ratio": 10.3,
+          "published": "2026-11-27",
+          "url": "https://www.youtube.com/watch?v=VAoN8G_bzkY"
         },
         {
-          "title": "What If Kuchisake-onna Was Your Big Sister? | Japanese Urban Legend",
-          "views": 10426,
-          "ratio": 9.9,
-          "published": "2026-12-20",
-          "url": "https://www.youtube.com/watch?v=NGTPyJbLp80"
+          "title": "Creepiest Urban Legends From Around the World Explained",
+          "views": 16997,
+          "ratio": 6.2,
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/watch?v=kkjiSfgbeZQ"
         },
         {
-          "title": "What If the White Lady Was Your Mom? | Filipino Urban Legend",
-          "views": 6816,
-          "ratio": 6.5,
-          "published": "2026-12-18",
-          "url": "https://www.youtube.com/watch?v=b-LUO8FHVbk"
+          "title": "What's Wrong With That Deer?",
+          "views": 13683,
+          "ratio": 5.0,
+          "published": "2026-11-25",
+          "url": "https://www.youtube.com/watch?v=Fs17UqnlMUY"
         },
         {
-          "title": "What If an Aswang Was Your Dad? | Filipino Urban Legend",
-          "views": 3981,
-          "ratio": 3.8,
-          "published": "2026-12-21",
-          "url": "https://www.youtube.com/watch?v=dLGulA5Blbs"
+          "title": "Craziest Japanese Urban Legends explained in 15 minutes",
+          "views": 12284,
+          "ratio": 4.5,
+          "published": "2026-12-01",
+          "url": "https://www.youtube.com/watch?v=Ua3mWqyL9OY"
         }
       ]
     },
@@ -94,77 +94,77 @@
       "channel": "hollnes animated",
       "subscribers": 19500,
       "channel_video_count": 10,
-      "channel_age_days": 7606,
-      "first_video_age_days": 352,
-      "best_ratio": 225.5,
+      "channel_age_days": 7607,
+      "first_video_age_days": 353,
+      "best_ratio": 225.6,
       "high_ratio_count": 6,
       "top_videos": [
         {
           "title": "5 Terrifying Sea Creatures You've Never Heard Of",
-          "views": 4397828,
-          "ratio": 225.5,
+          "views": 4398968,
+          "ratio": 225.6,
           "published": "2026-02-06",
           "url": "https://www.youtube.com/watch?v=5PK4zUk3iKs"
         },
         {
           "title": "5 Mythical Sea Creatures That Might Actually Exist",
-          "views": 534454,
+          "views": 534712,
           "ratio": 27.4,
           "published": "2026-05-22",
           "url": "https://www.youtube.com/watch?v=npfdWGlBvR8"
         },
         {
           "title": "5 Terrifying Sea Creatures You've Never Heard Of - Part 2",
-          "views": 343710,
+          "views": 344151,
           "ratio": 17.6,
           "published": "2026-10-02",
           "url": "https://www.youtube.com/watch?v=GF9kSzB3q_U"
         },
         {
           "title": "The Most Terrifying Mythical Creatures in History",
-          "views": 280990,
+          "views": 281263,
           "ratio": 14.4,
           "published": "2026-03-13",
           "url": "https://www.youtube.com/watch?v=LwWAIQNI66c"
         },
         {
           "title": "5 Disturbing Mythical Creatures You've Never Heard Of",
-          "views": 253562,
+          "views": 253651,
           "ratio": 13.0,
           "published": "2026-01-11",
           "url": "https://www.youtube.com/watch?v=FHDAmqE7bPE"
         },
         {
           "title": "The Most Terrifying Creatures in Each Ocean Layer",
-          "views": 230492,
+          "views": 230683,
           "ratio": 11.8,
           "published": "2026-10-31",
           "url": "https://www.youtube.com/watch?v=B8Tenii1hys"
         },
         {
           "title": "The Most Terrifying Trevor Henderson Creatures Explained in 10 Minutes",
-          "views": 81680,
+          "views": 81735,
           "ratio": 4.2,
           "published": "2026-06-27",
           "url": "https://www.youtube.com/watch?v=htreuR2Wk5s"
         },
         {
           "title": "Historical Myths That Turned Out To Be Real",
-          "views": 23781,
+          "views": 23810,
           "ratio": 1.2,
           "published": "2026-11-14",
           "url": "https://www.youtube.com/watch?v=Bk30J0yUmwc"
         },
         {
           "title": "The Deadliest Sea Animal of Every Period",
-          "views": 10435,
+          "views": 10579,
           "ratio": 0.5,
           "published": "2026-12-19",
           "url": "https://www.youtube.com/watch?v=qs1h77GRNOY"
         },
         {
           "title": "5 Worst Times to Be Alive in Human History",
-          "views": 6741,
+          "views": 6746,
           "ratio": 0.3,
           "published": "2026-09-05",
           "url": "https://www.youtube.com/watch?v=HuhLEsgGWt4"
@@ -175,77 +175,77 @@
       "channel": "The Astro Explainer",
       "subscribers": 12200,
       "channel_video_count": 11,
-      "channel_age_days": 414,
-      "first_video_age_days": 413,
-      "best_ratio": 143.0,
+      "channel_age_days": 415,
+      "first_video_age_days": 414,
+      "best_ratio": 143.3,
       "high_ratio_count": 6,
       "top_videos": [
         {
           "title": "The RAREST Astronomical Events We’ll See In Our Lifetime",
-          "views": 1744673,
-          "ratio": 143.0,
+          "views": 1748487,
+          "ratio": 143.3,
           "published": "2025-12-24",
           "url": "https://www.youtube.com/watch?v=mVa0knwn8vI"
         },
         {
           "title": "Every Terrifying Type Of Black Hole Explained in 7 Minutes",
-          "views": 1232588,
-          "ratio": 101.0,
+          "views": 1233965,
+          "ratio": 101.1,
           "published": "2026-09-03",
           "url": "https://www.youtube.com/watch?v=gADQAagCjPs"
         },
         {
           "title": "The Strangest Sounds In Space Explained",
-          "views": 1186525,
-          "ratio": 97.3,
+          "views": 1188528,
+          "ratio": 97.4,
           "published": "2025-11-21",
           "url": "https://www.youtube.com/watch?v=-XlQcOLLiNg"
         },
         {
           "title": "The Most Habitable Planets We’ve Ever Found",
-          "views": 620608,
-          "ratio": 50.9,
+          "views": 625989,
+          "ratio": 51.3,
           "published": "2026-10-08",
           "url": "https://www.youtube.com/watch?v=hbmDPwfjgc8"
         },
         {
           "title": "The STRANGEST Planets We’ve Ever Found Explained",
-          "views": 549881,
+          "views": 549978,
           "ratio": 45.1,
           "published": "2026-02-14",
           "url": "https://www.youtube.com/watch?v=uHHNPvAexTs"
         },
         {
           "title": "The Scariest Places in the Universe Explained in 10 Minutes",
-          "views": 349261,
+          "views": 349289,
           "ratio": 28.6,
           "published": "2026-09-18",
           "url": "https://www.youtube.com/watch?v=uVkmgH5VnGA"
         },
         {
           "title": "The Strangest Sounds In Space Explained (Part 2)",
-          "views": 97858,
+          "views": 98014,
           "ratio": 8.0,
           "published": "2026-08-30",
           "url": "https://www.youtube.com/watch?v=w89BV0GmmBQ"
         },
         {
           "title": "Alien Megastructures You've Never Heard Before",
-          "views": 91738,
+          "views": 91778,
           "ratio": 7.5,
           "published": "2025-11-11",
           "url": "https://www.youtube.com/watch?v=DrQDtzQxQhY"
         },
         {
           "title": "The Largest Black Holes in the Universe Explained",
-          "views": 84221,
-          "ratio": 6.9,
+          "views": 84816,
+          "ratio": 7.0,
           "published": "2026-12-04",
           "url": "https://www.youtube.com/watch?v=pTIksrBHv9M"
         },
         {
           "title": "The RAREST Stars in the Universe Explained",
-          "views": 6484,
+          "views": 6542,
           "ratio": 0.5,
           "published": "2026-12-10",
           "url": "https://www.youtube.com/watch?v=rytsptx0zec"
@@ -254,142 +254,61 @@
     },
     {
       "channel": "Human Zero",
-      "subscribers": 1280,
+      "subscribers": 1290,
       "channel_video_count": 7,
-      "channel_age_days": 83,
-      "first_video_age_days": 27,
-      "best_ratio": 358.6,
+      "channel_age_days": 84,
+      "first_video_age_days": 28,
+      "best_ratio": 360.3,
       "high_ratio_count": 4,
       "top_videos": [
         {
           "title": "Every Type of Black Hole Explained Like You're 5",
-          "views": 458972,
-          "ratio": 358.6,
+          "views": 464802,
+          "ratio": 360.3,
           "published": "2026-12-01",
           "url": "https://www.youtube.com/watch?v=bD1twN-lBq0"
         },
         {
           "title": "Every Type of Star Explained Like You're 5",
-          "views": 158493,
-          "ratio": 123.8,
+          "views": 159840,
+          "ratio": 123.9,
           "published": "2026-12-03",
           "url": "https://www.youtube.com/watch?v=4vCKp1-v0dk"
         },
         {
           "title": "Every Type of Galaxy Explained Like You're 5",
-          "views": 65405,
-          "ratio": 51.1,
+          "views": 66061,
+          "ratio": 51.2,
           "published": "2026-12-06",
           "url": "https://www.youtube.com/watch?v=BnxeWZWiuc4"
         },
         {
           "title": "Every Law of Physics Explained Like You're 5",
-          "views": 18876,
-          "ratio": 14.7,
+          "views": 19185,
+          "ratio": 14.9,
           "published": "2026-12-09",
           "url": "https://www.youtube.com/watch?v=tbRPJ9sP_aE"
         },
         {
           "title": "Every Type of Strange Planet Explained Like You're 5",
-          "views": 2703,
-          "ratio": 2.1,
+          "views": 2944,
+          "ratio": 2.3,
           "published": "2026-12-24",
           "url": "https://www.youtube.com/watch?v=hdyaYxBlYNM"
         },
         {
           "title": "Every Level of Cold Explained Like You're 5",
-          "views": 1767,
+          "views": 1791,
           "ratio": 1.4,
           "published": "2026-12-16",
           "url": "https://www.youtube.com/watch?v=Uu2wBz1WNNI"
         },
         {
           "title": "Every Level of Impact Explained Like You're 5",
-          "views": 157,
-          "ratio": 0.1,
+          "views": 262,
+          "ratio": 0.2,
           "published": "2026-12-28",
           "url": "https://www.youtube.com/watch?v=Y7Aic-snUCc"
-        }
-      ]
-    },
-    {
-      "channel": "Mythic Origins",
-      "subscribers": 1620,
-      "channel_video_count": 22,
-      "channel_age_days": 287,
-      "first_video_age_days": 261,
-      "best_ratio": 173.1,
-      "high_ratio_count": 4,
-      "top_videos": [
-        {
-          "title": "How Every Greek God Died",
-          "views": 280468,
-          "ratio": 173.1,
-          "published": "2026-12-09",
-          "url": "https://www.youtube.com/watch?v=VWTxKB80Vzc"
-        },
-        {
-          "title": "How Every Greek Villain Died",
-          "views": 150759,
-          "ratio": 93.1,
-          "published": "2026-12-03",
-          "url": "https://www.youtube.com/watch?v=uob6Wxlkc10"
-        },
-        {
-          "title": "How Every Greek Demigod Died",
-          "views": 101824,
-          "ratio": 62.9,
-          "published": "2026-12-05",
-          "url": "https://www.youtube.com/watch?v=DHJlObCETR0"
-        },
-        {
-          "title": "Every Half-Human Mythical Creature Explained",
-          "views": 71136,
-          "ratio": 43.9,
-          "published": "2026-12-07",
-          "url": "https://www.youtube.com/watch?v=du4V0T4A4lg"
-        },
-        {
-          "title": "How Every Greek Hero Died",
-          "views": 10565,
-          "ratio": 6.5,
-          "published": "2026-12-12",
-          "url": "https://www.youtube.com/watch?v=92StFhqX52I"
-        },
-        {
-          "title": "Aphrodite Was Never Just the Goddess of Love",
-          "views": 5200,
-          "ratio": 3.2,
-          "published": "2026-07-10",
-          "url": "https://www.youtube.com/watch?v=NMHaa1XbZqs"
-        },
-        {
-          "title": "Every Legendary Sword in Mythology Explained",
-          "views": 3583,
-          "ratio": 2.2,
-          "published": "2026-12-08",
-          "url": "https://www.youtube.com/watch?v=jo_sVsErgVA"
-        },
-        {
-          "title": "Egyptian Gods Explained in 13 Minutes",
-          "views": 2071,
-          "ratio": 1.3,
-          "published": "2026-04-12",
-          "url": "https://www.youtube.com/watch?v=n_CVZ0t3pGs"
-        },
-        {
-          "title": "How Every Norse Hero Died",
-          "views": 1937,
-          "ratio": 1.2,
-          "published": "2026-12-11",
-          "url": "https://www.youtube.com/watch?v=XJjxE_EmvSo"
-        },
-        {
-          "title": "Every Greek God Explained in 14 Minutes",
-          "views": 973,
-          "ratio": 0.6,
-          "published": "2026-06-14",
-          "url": "https://www.youtube.com/watch?v=3_O6S3xpaP8"
         }
       ]
     },
@@ -397,63 +316,63 @@
       "channel": "Zoxi ",
       "subscribers": 4220,
       "channel_video_count": 10,
-      "channel_age_days": 196,
-      "first_video_age_days": 169,
+      "channel_age_days": 197,
+      "first_video_age_days": 170,
       "best_ratio": 84.9,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "Every Mythology in the World Explained in 13 Minutes",
-          "views": 358120,
+          "views": 358179,
           "ratio": 84.9,
           "published": "2026-08-10",
           "url": "https://www.youtube.com/watch?v=dtOhXagWmN4"
         },
         {
           "title": "Every Werewolf Type Explained in 6 Minutes ",
-          "views": 279285,
-          "ratio": 66.2,
+          "views": 279673,
+          "ratio": 66.3,
           "published": "2026-07-25",
           "url": "https://www.youtube.com/watch?v=MCQJ15a_tJE"
         },
         {
           "title": "Every Types of Dragons Explained in 6 Minutes",
-          "views": 182541,
-          "ratio": 43.3,
+          "views": 183038,
+          "ratio": 43.4,
           "published": "2026-07-30",
           "url": "https://www.youtube.com/watch?v=vJ3upwfgKl8"
         },
         {
           "title": "Every underated Mythology in the World Explained in 21 minutes",
-          "views": 23514,
+          "views": 23522,
           "ratio": 5.6,
           "published": "2026-08-25",
           "url": "https://www.youtube.com/watch?v=1aNX_KS1aNo"
         },
         {
           "title": "Every Type of Wereanimal Explained in 15 Minutes",
-          "views": 20628,
+          "views": 20641,
           "ratio": 4.9,
           "published": "2026-08-29",
           "url": "https://www.youtube.com/watch?v=p2lwadl1TJA"
         },
         {
           "title": "Every Mythological Creature's Realistic Physique Explained in 13 Minutes",
-          "views": 12657,
+          "views": 12661,
           "ratio": 3.0,
           "published": "2026-08-18",
           "url": "https://www.youtube.com/watch?v=6BQkxzSvguI"
         },
         {
           "title": "Every FORGOTTEN Dragon Type Explained in 15 Minutes",
-          "views": 8026,
+          "views": 8070,
           "ratio": 1.9,
           "published": "2026-09-16",
           "url": "https://www.youtube.com/watch?v=vgGqNlJ_-pE"
         },
         {
           "title": "Every monster from Japanese Mythology Explained in 18 minutes",
-          "views": 7459,
+          "views": 7472,
           "ratio": 1.8,
           "published": "2026-09-02",
           "url": "https://www.youtube.com/watch?v=RV6ID2djFT4"
@@ -469,79 +388,79 @@
     },
     {
       "channel": "WW2 Escape Stories",
-      "subscribers": 9330,
+      "subscribers": 9360,
       "channel_video_count": 16,
-      "channel_age_days": 67,
-      "first_video_age_days": 65,
-      "best_ratio": 65.5,
+      "channel_age_days": 68,
+      "first_video_age_days": 66,
+      "best_ratio": 66.1,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "The True Story of Chuck Yeager, the Downed Pilot Who Carried a Wounded Comrade Across the Pyrenees",
-          "views": 611049,
-          "ratio": 65.5,
+          "views": 618842,
+          "ratio": 66.1,
           "published": "2026-11-01",
           "url": "https://www.youtube.com/watch?v=cyCfGL5TGow"
         },
         {
           "title": "The American POW Who Stole a German Fighter and Flew to Freedom: The Bob Hoover Story",
-          "views": 443468,
-          "ratio": 47.5,
+          "views": 446977,
+          "ratio": 47.8,
           "published": "2026-10-30",
           "url": "https://www.youtube.com/watch?v=w6dR95IL5oY"
         },
         {
           "title": "How an American Ace Escaped the Germans Disguised as a Woman: Ken Dahlberg | WW2 Documentary",
-          "views": 107508,
+          "views": 107648,
           "ratio": 11.5,
           "published": "2026-11-21",
           "url": "https://www.youtube.com/watch?v=0MoAjl_m2co"
         },
         {
           "title": "The RAF Officer Who Escaped 13 Times, Even From Sachsenhausen — The True Story of Jimmy James",
-          "views": 74158,
+          "views": 74188,
           "ratio": 7.9,
           "published": "2026-11-03",
           "url": "https://www.youtube.com/watch?v=ACcjtunfr7A"
         },
         {
           "title": "The American WW2 Pilot Who Took Off With His Captors Still on the Wing: The Jack Ilfrey Story",
-          "views": 60388,
+          "views": 60525,
           "ratio": 6.5,
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=4PTj7oC8D9E"
         },
         {
           "title": "The Tragic Story of George Grimson: The RAF Sergeant Who Escaped in German Uniform and Vanished",
-          "views": 59388,
+          "views": 59532,
           "ratio": 6.4,
           "published": "2026-10-26",
           "url": "https://www.youtube.com/watch?v=GJgRVdiW3-A"
         },
         {
           "title": "Why the Germans Never Caught America’s Top Ace: The Bud Mahurin Story",
-          "views": 45365,
+          "views": 45542,
           "ratio": 4.9,
           "published": "2026-11-07",
           "url": "https://www.youtube.com/watch?v=j7nxFE2m0os"
         },
         {
           "title": "How Soviet Officer Alexander Pechersky Broke 300 Prisoners Out of Sobibor",
-          "views": 24069,
+          "views": 24288,
           "ratio": 2.6,
           "published": "2026-10-28",
           "url": "https://www.youtube.com/watch?v=q6dNYSmbO9g"
         },
         {
           "title": "The Hidden Story of Douglas Bader, the Legless Ace Who Escaped Down a Rope of Bedsheets",
-          "views": 22768,
+          "views": 22792,
           "ratio": 2.4,
           "published": "2026-11-05",
           "url": "https://www.youtube.com/watch?v=XMioEtbyu0Q"
         },
         {
           "title": "The True Story of the French Officer Who Vaulted the Colditz Fence and Cycled Straight to Freedom",
-          "views": 20208,
+          "views": 20267,
           "ratio": 2.2,
           "published": "2026-10-24",
           "url": "https://www.youtube.com/watch?v=Zr5n-chm-e4"
@@ -550,79 +469,79 @@
     },
     {
       "channel": "Sloom",
-      "subscribers": 8080,
+      "subscribers": 8150,
       "channel_video_count": 11,
-      "channel_age_days": 365,
-      "first_video_age_days": 190,
-      "best_ratio": 38.3,
+      "channel_age_days": 366,
+      "first_video_age_days": 191,
+      "best_ratio": 38.1,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "Reddit Skinwalker Stories",
-          "views": 309085,
-          "ratio": 38.3,
+          "views": 310552,
+          "ratio": 38.1,
           "published": "2026-07-28",
           "url": "https://www.youtube.com/watch?v=AeiuUmEr14w"
         },
         {
           "title": "The Creepiest Stories On Reddit That Will Keep You Up At Night",
-          "views": 192347,
-          "ratio": 23.8,
+          "views": 193007,
+          "ratio": 23.7,
           "published": "2026-10-07",
           "url": "https://www.youtube.com/watch?v=aGJuuLEuCqY"
         },
         {
           "title": "Horrifying Skinwalker Encounters From Reddit",
-          "views": 108176,
-          "ratio": 13.4,
+          "views": 110050,
+          "ratio": 13.5,
           "published": "2026-06-21",
           "url": "https://www.youtube.com/watch?v=Cmv-7RVLetA"
         },
         {
           "title": "Terrifying Stories From Reddit",
-          "views": 26191,
+          "views": 26308,
           "ratio": 3.2,
           "published": "2026-09-27",
           "url": "https://www.youtube.com/watch?v=S5Tgv3OoAHU"
         },
         {
           "title": "Disturbing Reddit Stories",
-          "views": 21532,
+          "views": 21693,
           "ratio": 2.7,
           "published": "2026-07-17",
           "url": "https://www.youtube.com/watch?v=hXLB4kchi9Y"
         },
         {
           "title": "I Read The Most Disturbing Reddit Stories So You Don't Have To",
-          "views": 20952,
+          "views": 21175,
           "ratio": 2.6,
           "published": "2026-10-28",
           "url": "https://www.youtube.com/watch?v=qcSzEnYt26M"
         },
         {
+          "title": "The Most Disturbing Skinwalker Encounters From Reddit",
+          "views": 16252,
+          "ratio": 2.0,
+          "published": "2026-12-26",
+          "url": "https://www.youtube.com/watch?v=FxYmyxHdwrw"
+        },
+        {
           "title": "These Reddit Stories Will Haunt You Forever!",
-          "views": 15631,
+          "views": 15777,
           "ratio": 1.9,
           "published": "2026-08-11",
           "url": "https://www.youtube.com/watch?v=1j9PxTtL5YM"
         },
         {
           "title": "I Found These Stories On Reddit And Now I Can't Sleep",
-          "views": 13867,
+          "views": 13936,
           "ratio": 1.7,
           "published": "2026-09-09",
           "url": "https://www.youtube.com/watch?v=N8_HZ4A3LVE"
         },
         {
-          "title": "The Most Disturbing Skinwalker Encounters From Reddit",
-          "views": 13193,
-          "ratio": 1.6,
-          "published": "2026-12-26",
-          "url": "https://www.youtube.com/watch?v=FxYmyxHdwrw"
-        },
-        {
           "title": "The Most Disturbing Confessions On Reddit",
-          "views": 9390,
+          "views": 9445,
           "ratio": 1.2,
           "published": "2026-11-17",
           "url": "https://www.youtube.com/watch?v=tbN73u5j6CA"
@@ -633,77 +552,77 @@
       "channel": "Unsolved Odyssey",
       "subscribers": 2470,
       "channel_video_count": 23,
-      "channel_age_days": 615,
-      "first_video_age_days": 611,
+      "channel_age_days": 616,
+      "first_video_age_days": 612,
       "best_ratio": 32.8,
       "high_ratio_count": 3,
       "top_videos": [
         {
           "title": "Inside The Most Dangerous Ocean Mysteries Part 1",
-          "views": 80958,
+          "views": 80986,
           "ratio": 32.8,
           "published": "2025-05-06",
           "url": "https://www.youtube.com/watch?v=0lpRKIcTMMI"
         },
         {
           "title": "18 Terrifying Ocean Mysteries That Swallowed Entire Ships",
-          "views": 76471,
+          "views": 76589,
           "ratio": 31.0,
           "published": "2025-06-03",
           "url": "https://www.youtube.com/watch?v=mQ9ISSZ0sbE"
         },
         {
           "title": "4 HOURS Of MOST Unsolved Ocean Mysteries That Cannot Be Explained",
-          "views": 36735,
+          "views": 36821,
           "ratio": 14.9,
           "published": "2025-06-05",
           "url": "https://www.youtube.com/watch?v=yvf1JMgyCag"
         },
         {
           "title": "4+ Hours of REAL Sea Disasters To Fall Asleep To",
-          "views": 18939,
+          "views": 19013,
           "ratio": 7.7,
           "published": "2025-06-30",
           "url": "https://www.youtube.com/watch?v=zlCyjzW4yYU"
         },
         {
           "title": "Mysterious Deep Sea Scary Stories to Fall Asleep To",
-          "views": 14518,
+          "views": 14552,
           "ratio": 5.9,
           "published": "2025-07-05",
           "url": "https://www.youtube.com/watch?v=ghoX37HWa_Y"
         },
         {
           "title": "19 Most Dangerous Ocean Mysteries Unveiled from the Deep",
-          "views": 9334,
+          "views": 9381,
           "ratio": 3.8,
           "published": "2025-05-27",
           "url": "https://www.youtube.com/watch?v=-9sN7Oje4-A"
         },
         {
           "title": "Inside The Most Dangerous Ocean Mysteries Part 2",
-          "views": 7301,
+          "views": 7313,
           "ratio": 3.0,
           "published": "2025-05-10",
           "url": "https://www.youtube.com/watch?v=0Z0nz9fwXUo"
         },
         {
           "title": "4 Hours+ of Deep Sea Creatures Documentary Sleep Story with Ocean Sounds",
-          "views": 6208,
+          "views": 6220,
           "ratio": 2.5,
           "published": "2025-06-19",
           "url": "https://www.youtube.com/watch?v=T_msc083XFo"
         },
         {
           "title": "Mysterious Deep Sea Stories to Fall Asleep To",
-          "views": 5202,
+          "views": 5208,
           "ratio": 2.1,
           "published": "2025-06-21",
           "url": "https://www.youtube.com/watch?v=_qX38c9yKwk"
         },
         {
           "title": "18 Terrifying Ocean Mysteries That Scream from the Deep",
-          "views": 3706,
+          "views": 3715,
           "ratio": 1.5,
           "published": "2025-06-01",
           "url": "https://www.youtube.com/watch?v=5ELJBqtAnn0"
@@ -711,164 +630,217 @@
       ]
     },
     {
-      "channel": "Second Brain",
-      "subscribers": 19800,
-      "channel_video_count": 28,
-      "channel_age_days": 665,
-      "first_video_age_days": 639,
-      "best_ratio": 48.8,
-      "high_ratio_count": 2,
-      "top_videos": [
-        {
-          "title": "100 Dark Psychology Tricks That Feel Illegal To Know",
-          "views": 965808,
-          "ratio": 48.8,
-          "published": "2025-09-15",
-          "url": "https://www.youtube.com/watch?v=TgjroXC8IP4"
-        },
-        {
-          "title": "49 Psychological Mind Tricks That Feel Illegal To Know",
-          "views": 636948,
-          "ratio": 32.2,
-          "published": "2026-01-12",
-          "url": "https://www.youtube.com/watch?v=LlSFAy0AqKI"
-        },
-        {
-          "title": "100 Real-Life Cheat Codes That Feel Illegal to Know",
-          "views": 63574,
-          "ratio": 3.2,
-          "published": "2026-07-27",
-          "url": "https://www.youtube.com/watch?v=VGUoeZPHCbA"
-        },
-        {
-          "title": "50 Psychological Tricks That Feel Illegal To Win In Life",
-          "views": 33025,
-          "ratio": 1.7,
-          "published": "2026-07-13",
-          "url": "https://www.youtube.com/watch?v=Bte7Kwz6_zU"
-        },
-        {
-          "title": "100 Psychological Ways to Not Give a F*CK",
-          "views": 25431,
-          "ratio": 1.3,
-          "published": "2026-02-26",
-          "url": "https://www.youtube.com/watch?v=A_yfvlIk2Nw"
-        },
-        {
-          "title": "37 Dark Psychology Tricks That Feel Illegal To Know",
-          "views": 21102,
-          "ratio": 1.1,
-          "published": "2026-05-07",
-          "url": "https://www.youtube.com/watch?v=OC9nk39lSHM"
-        },
-        {
-          "title": "99 Dark Philosophical Ideas That Feel Illegal To Know",
-          "views": 4175,
-          "ratio": 0.2,
-          "published": "2026-08-06",
-          "url": "https://www.youtube.com/watch?v=Xnfb1G1F-nI"
-        },
-        {
-          "title": "100 Laws of Power That Feel Illegal To Know",
-          "views": 1132,
-          "ratio": 0.1,
-          "published": "2026-10-27",
-          "url": "https://www.youtube.com/watch?v=gPac5qfQe9g"
-        },
-        {
-          "title": "73 Psychology Experiments That Were So Dark They Got Banned",
-          "views": 1141,
-          "ratio": 0.1,
-          "published": "2026-09-06",
-          "url": "https://www.youtube.com/watch?v=2gl9aCDnJQg"
-        },
-        {
-          "title": "100 Manipulation Tactics Narcissists Use That Feel Illegal To Know",
-          "views": 1076,
-          "ratio": 0.1,
-          "published": "2026-07-17",
-          "url": "https://www.youtube.com/watch?v=2fbUBpP_CYg"
-        }
-      ]
-    },
-    {
       "channel": "The Ocean Chronicler",
       "subscribers": 7280,
       "channel_video_count": 17,
-      "channel_age_days": 264,
-      "first_video_age_days": 255,
+      "channel_age_days": 265,
+      "first_video_age_days": 256,
       "best_ratio": 131.3,
       "high_ratio_count": 1,
       "top_videos": [
         {
           "title": "Why We Stopped Exploring the Bottom of the Ocean and What Is Down There?",
-          "views": 955890,
+          "views": 956016,
           "ratio": 131.3,
           "published": "2026-04-18",
           "url": "https://www.youtube.com/watch?v=dBl2w_R7e-s"
         },
         {
           "title": "Deep Sea Mysteries That Scientists Can't Explain",
-          "views": 56522,
+          "views": 56529,
           "ratio": 7.8,
           "published": "2026-05-28",
           "url": "https://www.youtube.com/watch?v=aVerp5u4HoU"
         },
         {
           "title": "This Monster Has the Largest Eye on Earth (And It’s Real)",
-          "views": 15054,
+          "views": 15056,
           "ratio": 2.1,
           "published": "2026-04-26",
           "url": "https://www.youtube.com/watch?v=Ekbs1bq1C7M"
         },
         {
           "title": "The Waterfall Under the Ocean Taller Than Any on Land",
-          "views": 10533,
+          "views": 10538,
           "ratio": 1.4,
           "published": "2026-07-07",
           "url": "https://www.youtube.com/watch?v=ZyDv7gMued4"
         },
         {
           "title": "The Ocean's Deadliest Rivalry: Sperm Whale vs. Giant Squid",
-          "views": 3120,
+          "views": 3130,
           "ratio": 0.4,
           "published": "2026-04-28",
           "url": "https://www.youtube.com/watch?v=SYUY3COSdtY"
         },
         {
           "title": "The Underwater Lake That Kills What Swims Into It",
-          "views": 1920,
+          "views": 1922,
           "ratio": 0.3,
           "published": "2026-07-30",
           "url": "https://www.youtube.com/watch?v=XqgSUd37ebM"
         },
         {
           "title": "Why We Know Space Better Than Our Own Ocean?",
-          "views": 1110,
+          "views": 1113,
           "ratio": 0.2,
           "published": "2026-06-11",
           "url": "https://www.youtube.com/watch?v=LIazGb4e3HY"
         },
         {
           "title": "Why This Fish Fuses Its Body to Another for Life",
-          "views": 1303,
+          "views": 1304,
           "ratio": 0.2,
           "published": "2026-05-10",
           "url": "https://www.youtube.com/watch?v=mC3mgKJt1kY"
         },
         {
           "title": "Why The Ghost Ship Mary Celeste Was Found With No Crew (What Really Happened?)",
-          "views": 654,
+          "views": 655,
           "ratio": 0.1,
           "published": "2026-09-27",
           "url": "https://www.youtube.com/watch?v=DRkN2L4yO0U"
         },
         {
           "title": "We Reached the Deepest Point, Then Stayed Away for 52 Years",
-          "views": 917,
+          "views": 918,
           "ratio": 0.1,
           "published": "2026-08-23",
           "url": "https://www.youtube.com/watch?v=ZkBPBc4A08A"
+        }
+      ]
+    },
+    {
+      "channel": "The Financial Archives",
+      "subscribers": 5610,
+      "channel_video_count": 21,
+      "channel_age_days": 702,
+      "first_video_age_days": 517,
+      "best_ratio": 77.8,
+      "high_ratio_count": 1,
+      "top_videos": [
+        {
+          "title": "Every Type of Investment Explained for Beginners",
+          "views": 436215,
+          "ratio": 77.8,
+          "published": "2025-07-30",
+          "url": "https://www.youtube.com/watch?v=i-To1GILOhA"
+        },
+        {
+          "title": "POV: You Are The World's First Trillionaire",
+          "views": 9584,
+          "ratio": 1.7,
+          "published": "2026-06-24",
+          "url": "https://www.youtube.com/watch?v=eR4kJWqTLgM"
+        },
+        {
+          "title": "Every Type of Investment Explained like You're 5",
+          "views": 8581,
+          "ratio": 1.5,
+          "published": "2025-08-27",
+          "url": "https://www.youtube.com/watch?v=pdOHCtlxaKo"
+        },
+        {
+          "title": "The WORST Business Decisions Explained like You're 10",
+          "views": 2976,
+          "ratio": 0.5,
+          "published": "2026-03-21",
+          "url": "https://www.youtube.com/watch?v=dsvXPNi0-K0"
+        },
+        {
+          "title": "Every Major Market Crash Explained in 15 minutes",
+          "views": 2648,
+          "ratio": 0.5,
+          "published": "2025-10-08",
+          "url": "https://www.youtube.com/watch?v=wJnTKdtddOk"
+        },
+        {
+          "title": "The Untold Story of The Great Depression",
+          "views": 1414,
+          "ratio": 0.3,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=5KGuMJDSw-0"
+        },
+        {
+          "title": "The Wolf Of Wall Street Scam Explained in 18 minutes",
+          "views": 1461,
+          "ratio": 0.3,
+          "published": "2026-07-08",
+          "url": "https://www.youtube.com/watch?v=lGye68VJbwM"
+        },
+        {
+          "title": "Every Complex Financial Terms Explained in 8 minutes",
+          "views": 1681,
+          "ratio": 0.3,
+          "published": "2025-12-10",
+          "url": "https://www.youtube.com/watch?v=gKNt9NTy8WY"
+        },
+        {
+          "title": "Every Stock Market Term Explained for BEGINNERS.",
+          "views": 1418,
+          "ratio": 0.3,
+          "published": "2025-09-13",
+          "url": "https://www.youtube.com/watch?v=IXJCZifKEQU"
+        },
+        {
+          "title": "The WORST Business Decision in History Explained Like YOU'RE 10",
+          "views": 1374,
+          "ratio": 0.2,
+          "published": "2026-04-10",
+          "url": "https://www.youtube.com/watch?v=csrxDUYDNAc"
+        }
+      ]
+    },
+    {
+      "channel": "Your Spooky Chronicles",
+      "subscribers": 5080,
+      "channel_video_count": 6,
+      "channel_age_days": 280,
+      "first_video_age_days": 100,
+      "best_ratio": 10.3,
+      "high_ratio_count": 1,
+      "top_videos": [
+        {
+          "title": "White House Ghost Stories | Who Was Knocking at Four in the Morning",
+          "views": 52320,
+          "ratio": 10.3,
+          "published": "2026-10-22",
+          "url": "https://www.youtube.com/watch?v=lw2eWdrTbr4"
+        },
+        {
+          "title": "Christmas Ghost Stories | 6 Forgotten Tales of the Supernatural",
+          "views": 22038,
+          "ratio": 4.3,
+          "published": "2026-12-19",
+          "url": "https://www.youtube.com/watch?v=kp4kgJePOiY"
+        },
+        {
+          "title": "Buckingham Palace Ghost Stories: The Dark History They Don't Tell You",
+          "views": 8993,
+          "ratio": 1.8,
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=gmkBmr1cgJs"
+        },
+        {
+          "title": "Hollywood’s Deadliest Secrets: Why These Landmarks Are Haunted",
+          "views": 6617,
+          "ratio": 1.3,
+          "published": "2026-09-20",
+          "url": "https://www.youtube.com/watch?v=PHR4nGUehh8"
+        },
+        {
+          "title": "New Years Eve Ghost Stories | 5 Scary Encounters From Old Archives",
+          "views": 5201,
+          "ratio": 1.0,
+          "published": "2026-12-29",
+          "url": "https://www.youtube.com/watch?v=sA2EcyOxp8A"
+        },
+        {
+          "title": "Mary Shelley | The Real Ghost Encounters That Inspired Frankenstein",
+          "views": 1275,
+          "ratio": 0.3,
+          "published": "2026-10-16",
+          "url": "https://www.youtube.com/watch?v=eiZM9K6JxiQ"
         }
       ]
     }
